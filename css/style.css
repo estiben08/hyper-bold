@@ -316,3 +316,262 @@ html.lenis {
 .hyper-input::placeholder {
     color: rgba(158, 163, 168, 0.5);
 }
+
+/* Business Plan Financial Styling */
+.table-glass {
+    color: var(--color-white);
+    margin-bottom: 0;
+    vertical-align: middle;
+}
+.table-glass th {
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--color-silver);
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 1px solid rgba(192, 192, 192, 0.15);
+    padding: 16px 20px;
+}
+.table-glass td {
+    background: transparent;
+    color: var(--color-bright);
+    border-bottom: 1px solid rgba(192, 192, 192, 0.05);
+    padding: 16px 20px;
+    font-size: 0.95rem;
+}
+.table-glass tr:last-child td {
+    border-bottom: none;
+}
+.table-glass tr:hover td {
+    background: rgba(255, 255, 255, 0.02);
+}
+
+/* Scenario Badges & Tabs */
+.scenario-nav {
+    display: inline-flex;
+    background: rgba(22, 22, 22, 0.6);
+    border: 1px solid rgba(192, 192, 192, 0.12);
+    border-radius: 50px;
+    padding: 6px;
+    gap: 6px;
+}
+.btn-scenario {
+    background: transparent;
+    border: none;
+    color: var(--color-aluminum);
+    padding: 10px 24px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.btn-scenario:hover {
+    color: var(--color-white);
+}
+.btn-scenario.active {
+    background: var(--gradient-silver);
+    color: var(--color-main);
+    box-shadow: 0 4px 15px rgba(192, 192, 192, 0.2);
+}
+
+.badge-financial {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    border: 1px solid rgba(192, 192, 192, 0.2);
+    background: rgba(192, 192, 192, 0.05);
+    color: var(--color-silver);
+}
+.badge-financial.positive {
+    border-color: rgba(76, 209, 149, 0.4);
+    background: rgba(76, 209, 149, 0.1);
+    color: #4cd195;
+}
+.badge-financial.highlight {
+    border-color: rgba(255, 255, 255, 0.4);
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--color-white);
+}
+
+/* Financial Calculator Sliders */
+.hyper-range {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 8px;
+    border-radius: 4px;
+    background: rgba(192, 192, 192, 0.15);
+    outline: none;
+    transition: opacity 0.2s;
+}
+.hyper-range::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: var(--color-white);
+    box-shadow: 0 0 10px rgba(192, 192, 192, 0.8);
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+.hyper-range::-webkit-slider-thumb:hover {
+    transform: scale(1.2);
+}
+
+/* Financial Stat Metric Cards */
+.stat-box {
+    border-left: 3px solid var(--color-silver);
+    padding-left: 16px;
+}
+.stat-box.success {
+    border-left-color: #4cd195;
+}
+
+/* ADSO Platform & Neiva Live Map Styling */
+.neiva-map-container {
+    position: relative;
+    width: 100%;
+    height: 480px;
+    background: radial-gradient(circle at 50% 50%, rgba(22, 22, 22, 0.8) 0%, rgba(5, 5, 5, 0.95) 100%),
+                repeating-linear-gradient(0deg, rgba(192, 192, 192, 0.03) 0px, rgba(192, 192, 192, 0.03) 1px, transparent 1px, transparent 40px),
+                repeating-linear-gradient(90deg, rgba(192, 192, 192, 0.03) 0px, rgba(192, 192, 192, 0.03) 1px, transparent 1px, transparent 40px);
+    border-radius: 24px;
+    border: 1px solid rgba(192, 192, 192, 0.12);
+    overflow: hidden;
+    box-shadow: inset 0 0 50px rgba(0, 0, 0, 0.8);
+}
+
+.map-pin {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    cursor: pointer;
+    z-index: 10;
+    transition: transform 0.3s ease;
+}
+.map-pin:hover {
+    transform: translate(-50%, -50%) scale(1.15);
+    z-index: 20;
+}
+.pin-badge {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 14px;
+    background: rgba(10, 10, 10, 0.85);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(192, 192, 192, 0.2);
+    border-radius: 30px;
+    color: var(--color-white);
+    font-size: 0.85rem;
+    font-weight: 600;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    white-space: nowrap;
+}
+.pin-badge.busy {
+    border-color: rgba(255, 171, 0, 0.5);
+}
+.pin-badge.available {
+    border-color: rgba(76, 209, 149, 0.5);
+}
+
+.pulse-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+}
+.pulse-dot.green {
+    background: #4cd195;
+    box-shadow: 0 0 10px #4cd195;
+    animation: pulse-green 2s infinite;
+}
+.pulse-dot.orange {
+    background: #ffab00;
+    box-shadow: 0 0 10px #ffab00;
+    animation: pulse-orange 1.5s infinite;
+}
+
+@keyframes pulse-green {
+    0% { box-shadow: 0 0 0 0 rgba(76, 209, 149, 0.6); }
+    70% { box-shadow: 0 0 0 10px rgba(76, 209, 149, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(76, 209, 149, 0); }
+}
+@keyframes pulse-orange {
+    0% { box-shadow: 0 0 0 0 rgba(255, 171, 0, 0.6); }
+    70% { box-shadow: 0 0 0 10px rgba(255, 171, 0, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(255, 171, 0, 0); }
+}
+
+/* Telemetry Card Progress Bar */
+.charge-progress {
+    height: 10px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+}
+.charge-progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, #4cd195 0%, #00e5ff 100%);
+    border-radius: 10px;
+    transition: width 0.5s ease;
+}
+
+/* Plan Subscription Cards */
+.plan-card {
+    background: rgba(22, 22, 22, 0.4);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(192, 192, 192, 0.08);
+    border-radius: 24px;
+    padding: 40px 30px;
+    transition: all 0.4s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.plan-card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(192, 192, 192, 0.3);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+}
+.plan-card.featured {
+    border-color: rgba(192, 192, 192, 0.4);
+    background: rgba(30, 30, 30, 0.6);
+    box-shadow: 0 10px 30px rgba(192, 192, 192, 0.1);
+}
+
+/* Loyalty Tracker Bar */
+.loyalty-progress-container {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(192, 192, 192, 0.1);
+    border-radius: 20px;
+    padding: 30px;
+}
+.charge-step-dot {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(192, 192, 192, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    color: var(--color-aluminum);
+    transition: all 0.3s ease;
+}
+.charge-step-dot.completed {
+    background: var(--gradient-silver);
+    color: var(--color-main);
+    border-color: var(--color-white);
+    box-shadow: 0 0 15px rgba(192, 192, 192, 0.4);
+}
+
+

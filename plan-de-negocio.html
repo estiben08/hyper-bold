@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan de Negocio - Números Limpios | Hyper Bold</title>
+    <meta name="description" content="Plan de negocio y modelo financiero transparente para la red de carga rápida de vehículos eléctricos Hyper Bold en Neiva, Huila.">
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- FontAwesome (Icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Canvas for subtle background particles -->
+    <canvas id="hero-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top hyper-nav">
+        <div class="container">
+            <a class="navbar-brand text-white fw-bold fs-4" href="index.html">
+                <span class="silver-text">HYPER</span> BOLD
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars text-white"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto gap-3 align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html#solucion">Solución</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#mapa">Estaciones</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#roadmap">Roadmap</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#equipo">Equipo</a></li>
+                    <li class="nav-item"><a class="nav-link text-white fw-bold active" href="plan-de-negocio.html">Plan de Negocio</a></li>
+                    <li class="nav-item"><a class="nav-link text-white fw-semibold" href="plataforma-adso.html">Plataforma ADSO</a></li>
+                    <li class="nav-item">
+                        <a class="btn btn-silver px-4" href="index.html#contacto">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. Hero Plan de Negocio -->
+    <section class="hero-section d-flex align-items-center justify-content-center text-center position-relative min-vh-100" id="inicio">
+        <div class="container z-2 pt-5">
+            <div class="badge-financial highlight mb-3" data-aos="fade-down">
+                <i class="fa-solid fa-calculator me-2"></i> Modelo Financiero Transparente
+            </div>
+            <h1 class="display-2 fw-bold text-white mb-4 hero-title">
+                Plan de Negocio:<br>
+                <span class="silver-gradient">Números Limpios</span>
+            </h1>
+            <p class="lead text-aluminum mb-5 hero-subtitle max-w-md mx-auto">
+                15 cargadores | 3 ubicaciones estratégicas | 0 empleados en sitio (operación 100% automatizada).
+            </p>
+
+            <!-- Key Specs Banner -->
+            <div class="row g-4 justify-content-center" data-aos="fade-up" data-aos-delay="200">
+                <div class="col-6 col-md-3">
+                    <div class="glass-card p-4 text-center">
+                        <h3 class="display-6 fw-bold text-silver mb-1">15</h3>
+                        <p class="text-aluminum small mb-0">Cargadores (6 DC / 9 AC)</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="glass-card p-4 text-center">
+                        <h3 class="display-6 fw-bold text-silver mb-1">3</h3>
+                        <p class="text-aluminum small mb-0">Ubicaciones en Neiva</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="glass-card p-4 text-center">
+                        <h3 class="display-6 fw-bold text-silver mb-1">$1,406M</h3>
+                        <p class="text-aluminum small mb-0">Inversión Net. (Exclusión IVA)</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="glass-card p-4 text-center">
+                        <h3 class="display-6 fw-bold text-white mb-1">~2.9 yrs</h3>
+                        <p class="text-aluminum small mb-0">Retorno (Mod. Moderado)</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-5">
+                <a href="#escenarios" class="btn btn-silver btn-lg px-5 py-3 me-3 mb-3 mb-sm-0">Explorar Escenarios</a>
+                <a href="#calculadora" class="btn btn-outline-silver btn-lg px-5 py-3">Simulador Interactivo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Inversión Inicial (CAPEX) -->
+    <section class="section-padding dark-section" id="inversion">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h6 class="text-silver text-uppercase letter-spacing-2 mb-2">Sección 1</h6>
+                <h2 class="display-4 fw-bold text-white mb-3">Inversión Total — Lo que pones</h2>
+                <p class="text-aluminum lead max-w-md mx-auto">Desglose transparente del capital requerido para hardware, obra e infraestructura inicial.</p>
+            </div>
+
+            <div class="row g-4 mb-5">
+                <!-- Equipos -->
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="glass-card p-4 h-100">
+                        <h4 class="text-silver fw-bold mb-3"><i class="fa-solid fa-bolt me-2"></i> 1. Equipos de Carga</h4>
+                        <div class="table-responsive">
+                            <table class="table table-glass">
+                                <thead>
+                                    <tr>
+                                        <th>Equipo</th>
+                                        <th>Cant.</th>
+                                        <th>Costo c/u</th>
+                                        <th class="text-end">Total</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Supercargador DC 150kW</td>
+                                        <td>6</td>
+                                        <td>$180,000,000</td>
+                                        <td class="text-end fw-bold text-white">$1,080,000,000</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Instalación eléctrica DC</td>
+                                        <td>6</td>
+                                        <td>$45,000,000</td>
+                                        <td class="text-end fw-bold text-white">$270,000,000</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Cargador AC 22kW</td>
+                                        <td>9</td>
+                                        <td>$4,500,000</td>
+                                        <td class="text-end fw-bold text-white">$40,500,000</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Instalación eléctrica AC</td>
+                                        <td>9</td>
+                                        <td>$3,000,000</td>
+                                        <td class="text-end fw-bold text-white">$27,000,000</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Infraestructura y Tecnología -->
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="glass-card p-4 h-100">
+                        <h4 class="text-silver fw-bold mb-3"><i class="fa-solid fa-layer-group me-2"></i> 2. Infraestructura & Tecnología (× 3 sitios)</h4>
+                        <div class="table-responsive">
+                            <table class="table table-glass">
+                                <thead>
+                                    <tr>
+                                        <th>Concepto</th>
+                                        <th class="text-end">Total COP</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Obra civil (bases, canalizaciones, demarcación)</td>
+                                        <td class="text-end fw-bold">$45,000,000</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Permisos y certificación RETIE</td>
+                                        <td class="text-end fw-bold">$36,000,000</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Señalización e imagen de marca</td>
+                                        <td class="text-end fw-bold">$24,000,000</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Cámara CCTV + Routers industriales</td>
+                                        <td class="text-end fw-bold">$27,000,000</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Software CPMS + App Móvil + Pasarela</td>
+                                        <td class="text-end fw-bold">$87,000,000</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Página Web + Constitución + Seguros año 1</td>
+                                        <td class="text-end fw-bold">$37,500,000</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Inversión Resumen Total Card -->
+            <div class="glass-card p-4 p-md-5 border-silver-subtle" data-aos="zoom-in">
+                <div class="row align-items-center">
+                    <div class="col-lg-7 mb-4 mb-lg-0">
+                        <h3 class="display-6 fw-bold text-white mb-2">Total Inversión Requerida</h3>
+                        <p class="text-aluminum mb-0">
+                            Gracias a la <strong>Ley 1964 de Movilidad Eléctrica</strong>, se aplica la exclusión del IVA en infraestructura de carga rápida, reduciendo significativamente el capital requerido.
+                        </p>
+                    </div>
+                    <div class="col-lg-5 text-lg-end">
+                        <div class="stat-box mb-3 d-inline-block text-start">
+                            <span class="text-aluminum text-uppercase small d-block">Sin beneficio de IVA</span>
+                            <span class="fs-4 text-silver text-decoration-line-through">$1,674,000,000 COP</span>
+                        </div>
+                        <div class="stat-box success d-inline-block text-start ms-md-4">
+                            <span class="text-silver text-uppercase small d-block">Con exclusión IVA (Ley 1964)</span>
+                            <span class="display-5 fw-bold text-white silver-gradient">~$1,406,000,000 COP</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Costos Mensuales (OPEX) -->
+    <section class="section-padding deep-dark-section" id="gastos">
+        <div class="container">
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <h6 class="text-silver text-uppercase letter-spacing-2 mb-2">Sección 2</h6>
+                    <h2 class="display-4 fw-bold text-white mb-3">Costos Mensuales Operativos</h2>
+                    <p class="text-aluminum lead">
+                        Operación virtual automatizada sin nómina pesada en sitio. Gastos fijos controlados y predecibles.
+                    </p>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="glass-card p-4">
+                        <div class="d-flex align-items-center justify-content-between">
+                            <div>
+                                <span class="text-aluminum text-uppercase small">Costos Fijos Operativos</span>
+                                <h3 class="display-5 fw-bold text-white mb-0">$17,800,000 <span class="fs-6 text-aluminum">/mes</span></h3>
+                            </div>
+                            <div class="badge-financial positive">
+                                0 empleados en sitio
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tabla de Costos Fijos -->
+            <div class="glass-card p-4 mb-5" data-aos="fade-up">
+                <h5 class="text-silver fw-bold mb-4"><i class="fa-solid fa-list-check me-2"></i> Desglose de Gastos Fijos ($17,800,000/mes)</h5>
+                <div class="row g-3">
+                    <div class="col-md-4 col-sm-6">
+                        <div class="p-3 bg-dark bg-opacity-50 rounded-3 border border-secondary border-opacity-10">
+                            <span class="text-aluminum small d-block">Software CPMS</span>
+                            <strong class="text-white">$2,500,000 /mes</strong>
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-sm-6">
+                        <div class="p-3 bg-dark bg-opacity-50 rounded-3 border border-secondary border-opacity-10">
+                            <span class="text-aluminum small d-block">Soporte Remoto (1 persona chat/call)</span>
+                            <strong class="text-white">$2,500,000 /mes</strong>
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-sm-6">
+                        <div class="p-3 bg-dark bg-opacity-50 rounded-3 border border-secondary border-opacity-10">
+                            <span class="text-aluminum small d-block">Arriendo / Canon Espacio (3 sitios)</span>
+                            <strong class="text-white">$3,000,000 /mes</strong>
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-sm-6">
+                        <div class="p-3 bg-dark bg-opacity-50 rounded-3 border border-secondary border-opacity-10">
+                            <span class="text-aluminum small d-block">Mantenimiento Técnico Preventivo</span>
+                            <strong class="text-white">$2,800,000 /mes</strong>
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-sm-6">
+                        <div class="p-3 bg-dark bg-opacity-50 rounded-3 border border-secondary border-opacity-10">
+                            <span class="text-aluminum small d-block">Marketing & Redes Sociales</span>
+                            <strong class="text-white">$2,000,000 /mes</strong>
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-sm-6">
+                        <div class="p-3 bg-dark bg-opacity-50 rounded-3 border border-secondary border-opacity-10">
+                            <span class="text-aluminum small d-block">Seguro, Contador, CCTV e Internet</span>
+                            <strong class="text-white">$5,000,000 /mes</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Escenarios Interactivos & Ganancia Neta Libre -->
+    <section class="section-padding dark-section" id="escenarios">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h6 class="text-silver text-uppercase letter-spacing-2 mb-2">Secciones 3 & 4</h6>
+                <h2 class="display-4 fw-bold text-white mb-3">Escenarios & Utilidad Neta Libre</h2>
+                <p class="text-aluminum lead max-w-md mx-auto">
+                    Selecciona un escenario para evaluar el rendimiento mensual, el impacto tributario de la depreciación y la ganancia libre en tu bolsillo.
+                </p>
+                
+                <!-- Selector Buttons -->
+                <div class="mt-4">
+                    <div class="scenario-nav">
+                        <button class="btn-scenario" data-scenario="conservador">🔴 Conservador (Año 1)</button>
+                        <button class="btn-scenario active" data-scenario="moderado">🟡 Moderado (Año 2)</button>
+                        <button class="btn-scenario" data-scenario="optimista">🟢 Optimista (Año 3+)</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dynamic Scenario Display Board -->
+            <div class="row g-4 mb-5">
+                <!-- Financial Waterfall -->
+                <div class="col-lg-7" data-aos="fade-right">
+                    <div class="glass-card p-4 p-md-5 h-100">
+                        <div class="d-flex justify-content-between align-items-center mb-4">
+                            <h4 class="text-white fw-bold mb-0">Flujo Financiero Paso a Paso</h4>
+                            <span class="badge-financial" data-field="badge">🟡 Moderado</span>
+                        </div>
+
+                        <div class="vstack gap-3">
+                            <div class="d-flex justify-content-between align-items-center pb-2 border-bottom border-secondary border-opacity-25">
+                                <span class="text-aluminum"><i class="fa-solid fa-circle-arrow-down text-success me-2"></i> Ingresos Totales Ventas / mes</span>
+                                <strong class="fs-5 text-white" data-field="ingresosTotal">$168,300,000</strong>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center pb-2 border-bottom border-secondary border-opacity-25">
+                                <span class="text-aluminum"><i class="fa-solid fa-bolt text-warning me-2"></i> Energía ElectroHuila</span>
+                                <span class="text-silver" data-field="energiaCost">-$91,728,000</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center pb-2 border-bottom border-secondary border-opacity-25">
+                                <span class="text-aluminum"><i class="fa-solid fa-building text-info me-2"></i> Costos Fijos Operativos</span>
+                                <span class="text-silver" data-field="fijosCost">-$17,800,000</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center pb-2 border-bottom border-secondary border-opacity-25">
+                                <span class="text-aluminum"><i class="fa-solid fa-credit-card me-2"></i> Comisiones Pasarela (2.5%) + ICA (0.7%)</span>
+                                <span class="text-silver" data-field="comisionesICA">-$5,386,000</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center pb-2 border-bottom border-secondary border-opacity-25 bg-dark bg-opacity-50 p-2 rounded">
+                                <span class="text-white font-monospace">Utilidad Antes de Impuesto Renta</span>
+                                <strong class="text-white" data-field="utilidadAntesRenta">$53,386,000</strong>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center pb-2 border-bottom border-secondary border-opacity-25">
+                                <span class="text-aluminum"><i class="fa-solid fa-receipt me-2"></i> Impuesto Renta (con deducción por depreciación)</span>
+                                <span class="text-silver" data-field="impuestoRenta">-$13,803,000</span>
+                            </div>
+                        </div>
+
+                        <!-- Tip Box on Depreciation -->
+                        <div class="mt-4 p-3 rounded-3 bg-secondary bg-opacity-10 border border-secondary border-opacity-25">
+                            <p class="small text-aluminum mb-0">
+                                <i class="fa-solid fa-shield-halved text-silver me-2"></i>
+                                <strong>Escudo Fiscal de Depreciación:</strong> La depreciación de los equipos ($13.95M/mes) reduce la base gravable de impuestos sin ser un desembolso en efectivo, maximizando el efectivo limpio recibido.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Final Net Profit Outcome Card -->
+                <div class="col-lg-5" data-aos="fade-left">
+                    <div class="glass-card p-4 p-md-5 h-100 d-flex flex-column justify-content-between border-silver-subtle position-relative">
+                        <div class="glow-effect"></div>
+                        <div>
+                            <span class="text-silver text-uppercase letter-spacing-2 small d-block mb-2">Lo que entra libre a tu bolsillo</span>
+                            <h3 class="display-4 fw-bold text-white mb-2 silver-gradient" data-field="netoMes">$39,583,000</h3>
+                            <span class="text-aluminum d-block mb-4">Ganancia Neta Libre / Mes</span>
+
+                            <hr class="border-secondary border-opacity-25 mb-4">
+
+                            <div class="mb-4">
+                                <span class="text-aluminum small d-block mb-1">Ganancia Neta Libre / Año</span>
+                                <h4 class="display-6 fw-bold text-white mb-0" data-field="netoAno">$474,996,000</h4>
+                            </div>
+
+                            <div class="row g-3">
+                                <div class="col-6">
+                                    <div class="stat-box success">
+                                        <span class="text-aluminum small d-block">Retorno Inversión</span>
+                                        <strong class="fs-5 text-white" data-field="retornoAnos">2.9 años</strong>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="stat-box">
+                                        <span class="text-aluminum small d-block">Margen Neto Real</span>
+                                        <strong class="fs-5 text-white" data-field="margenNeto">23.5%</strong>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-4 pt-3">
+                            <a href="#contacto" class="btn btn-silver w-100 py-3 fw-bold">Invertir en este Escenario</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Simulador Interactivo de ROI -->
+    <section class="section-padding deep-dark-section" id="calculadora">
+        <div class="container">
+            <div class="glass-card p-4 p-md-5" data-aos="zoom-in">
+                <div class="row align-items-center mb-4">
+                    <div class="col-md-8">
+                        <h6 class="text-silver text-uppercase letter-spacing-2 mb-2"><i class="fa-solid fa-sliders me-2"></i> Herramienta Interactiva</h6>
+                        <h2 class="display-5 fw-bold text-white mb-0">Simula tu propia Rentabilidad</h2>
+                    </div>
+                    <div class="col-md-4 text-md-end mt-3 mt-md-0">
+                        <span class="badge-financial highlight">Modifica las variables en tiempo real</span>
+                    </div>
+                </div>
+
+                <div class="row g-4">
+                    <!-- Range Controls -->
+                    <div class="col-lg-6">
+                        <div class="vstack gap-4 bg-dark bg-opacity-40 p-4 rounded-4 border border-secondary border-opacity-10">
+                            <div>
+                                <div class="d-flex justify-content-between mb-2">
+                                    <label class="text-aluminum font-monospace small mb-0">Sesiones DC por cargador / día</label>
+                                    <span class="text-white fw-bold" id="val-dc-sessions">7 /día</span>
+                                </div>
+                                <input type="range" class="hyper-range" id="calc-dc-sessions" min="2" max="18" value="7">
+                            </div>
+
+                            <div>
+                                <div class="d-flex justify-content-between mb-2">
+                                    <label class="text-aluminum font-monospace small mb-0">Sesiones AC por cargador / día</label>
+                                    <span class="text-white fw-bold" id="val-ac-sessions">4 /día</span>
+                                </div>
+                                <input type="range" class="hyper-range" id="calc-ac-sessions" min="1" max="12" value="4">
+                            </div>
+
+                            <div>
+                                <div class="d-flex justify-content-between mb-2">
+                                    <label class="text-aluminum font-monospace small mb-0">Precio venta DC por kWh ($ COP)</label>
+                                    <span class="text-white fw-bold" id="val-dc-price">$2,500/kWh</span>
+                                </div>
+                                <input type="range" class="hyper-range" id="calc-dc-price" min="2000" max="3200" step="50" value="2500">
+                            </div>
+
+                            <div>
+                                <div class="d-flex justify-content-between mb-2">
+                                    <label class="text-aluminum font-monospace small mb-0">Precio venta AC por kWh ($ COP)</label>
+                                    <span class="text-white fw-bold" id="val-ac-price">$1,800/kWh</span>
+                                </div>
+                                <input type="range" class="hyper-range" id="calc-ac-price" min="1400" max="2400" step="50" value="1800">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Computed Outputs -->
+                    <div class="col-lg-6">
+                        <div class="bg-dark bg-opacity-60 p-4 rounded-4 border border-silver-subtle h-100 d-flex flex-column justify-content-between">
+                            <div>
+                                <h5 class="text-silver fw-bold mb-4">Resultados Proyectados de tu Simulación</h5>
+                                <div class="row g-3 mb-4">
+                                    <div class="col-6">
+                                        <span class="text-aluminum small d-block">Ingresos Mensuales</span>
+                                        <strong class="fs-5 text-white" id="calc-out-ingresos">$168,300,000</strong>
+                                    </div>
+                                    <div class="col-6">
+                                        <span class="text-aluminum small d-block">Gastos Totales / mes</span>
+                                        <strong class="fs-5 text-silver" id="calc-out-gastos">$114,914,000</strong>
+                                    </div>
+                                </div>
+
+                                <hr class="border-secondary border-opacity-25">
+
+                                <div class="py-2">
+                                    <span class="text-silver text-uppercase small d-block mb-1">Ganancia Neta Libre Estimada / Mes</span>
+                                    <h2 class="display-5 fw-bold text-white silver-gradient mb-0" id="calc-out-neto-mes">$39,583,000</h2>
+                                </div>
+
+                                <div class="py-2">
+                                    <span class="text-aluminum small d-block">Ganancia Neta Libre Estimada / Año</span>
+                                    <h4 class="fs-3 fw-bold text-white mb-0" id="calc-out-neto-ano">$474,996,000</h4>
+                                </div>
+                            </div>
+
+                            <div class="pt-3 border-top border-secondary border-opacity-25 d-flex justify-content-between align-items-center">
+                                <span class="text-aluminum">Tiempo de Retorno de Inversión (Payback):</span>
+                                <span class="badge-financial positive fs-6" id="calc-out-payback">2.9 años</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Proyección Acumulada a 5 Años -->
+    <section class="section-padding dark-section" id="proyeccion-5anos">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h6 class="text-silver text-uppercase letter-spacing-2 mb-2">Sección 5</h6>
+                <h2 class="display-4 fw-bold text-white mb-3">Retorno Progresivo a 5 Años</h2>
+                <p class="text-aluminum lead max-w-md mx-auto">
+                    Evolución estimada de acumulación libre de efectivo considerando el escalamiento natural de la curva de adopción EV en el Huila.
+                </p>
+            </div>
+
+            <!-- Table 5 Years -->
+            <div class="glass-card p-4 p-md-5 mb-5" data-aos="fade-up">
+                <div class="table-responsive">
+                    <table class="table table-glass align-middle">
+                        <thead>
+                            <tr>
+                                <th>Año</th>
+                                <th>Escenario de Operación</th>
+                                <th>Libre Generado en el Año</th>
+                                <th class="text-end">Efectivo Libre Acumulado</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong class="text-white">Año 1</strong></td>
+                                <td><span class="badge-financial">🔴 Conservador</span></td>
+                                <td>+$202,584,000</td>
+                                <td class="text-end fw-bold text-white">$202,584,000</td>
+                            </tr>
+                            <tr>
+                                <td><strong class="text-white">Año 2</strong></td>
+                                <td><span class="badge-financial">🟡 Moderado</span></td>
+                                <td>+$474,996,000</td>
+                                <td class="text-end fw-bold text-white">$677,580,000</td>
+                            </tr>
+                            <tr>
+                                <td><strong class="text-white">Año 3</strong></td>
+                                <td><span class="badge-financial">🟡 Moderado-Optimista</span></td>
+                                <td>+$711,702,000</td>
+                                <td class="text-end fw-bold text-white">$1,389,282,000</td>
+                            </tr>
+                            <tr>
+                                <td><strong class="text-white">Año 4</strong></td>
+                                <td><span class="badge-financial positive">🟢 Optimista</span></td>
+                                <td>+$948,408,000</td>
+                                <td class="text-end fw-bold text-white">$2,337,690,000</td>
+                            </tr>
+                            <tr>
+                                <td><strong class="text-white">Año 5</strong></td>
+                                <td><span class="badge-financial positive">🟢 Optimista</span></td>
+                                <td>+$948,408,000</td>
+                                <td class="text-end fw-bold text-white">$3,286,098,000</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Summary Totals -->
+            <div class="row g-4" data-aos="zoom-in">
+                <div class="col-md-4">
+                    <div class="glass-card p-4 text-center">
+                        <span class="text-aluminum text-uppercase small d-block mb-1">Total Libre Acumulado en 5 Años</span>
+                        <h3 class="display-6 fw-bold text-white mb-0">~$3,285,000,000</h3>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="glass-card p-4 text-center">
+                        <span class="text-aluminum text-uppercase small d-block mb-1">Inversión Inicial Descontada</span>
+                        <h3 class="display-6 fw-bold text-silver mb-0">-$1,674,000,000</h3>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="glass-card p-4 text-center border-silver-subtle">
+                        <span class="text-silver text-uppercase small d-block mb-1">Ganancia Real Limpia en 5 Años</span>
+                        <h3 class="display-6 fw-bold text-white silver-gradient mb-0">~$1,611,000,000</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer & Contact CTA -->
+    <footer class="deep-dark-section py-5 border-top border-secondary border-opacity-10" id="contacto">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0 text-center text-lg-start">
+                    <h3 class="fw-bold text-white mb-2"><span class="silver-text">HYPER</span> BOLD</h3>
+                    <p class="text-aluminum mb-0">¿Listo para formar parte de la primera red de carga privada del Huila?</p>
+                </div>
+                <div class="col-lg-6 text-center text-lg-end">
+                    <a href="index.html#contacto" class="btn btn-silver btn-lg px-5 py-3 me-2 mb-2 mb-sm-0">Agendar Reunión de Inversión</a>
+                    <a href="index.html" class="btn btn-outline-silver btn-lg px-4 py-3">Volver al Inicio</a>
+                </div>
+            </div>
+            <div class="mt-5 pt-4 border-top border-secondary border-opacity-10 text-center text-aluminum small">
+                &copy; 2026 Hyper Bold. Todos los derechos reservados. Neiva, Huila, Colombia.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.29/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- App Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/business-plan.js"></script>
+</body>
+</html>

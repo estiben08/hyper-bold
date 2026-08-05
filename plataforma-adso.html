@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plataforma Tecnológica ADSO | Hyper Bold</title>
+    <meta name="description" content="Ecosistema de software e infraestructura digital Hyper Bold: Telemetría en tiempo real de cargadores en Neiva, suscripciones, fidelización y sistema de referidos.">
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- FontAwesome (Icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Canvas for background particles -->
+    <canvas id="hero-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top hyper-nav">
+        <div class="container">
+            <a class="navbar-brand text-white fw-bold fs-4" href="index.html">
+                <span class="silver-text">HYPER</span> BOLD
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars text-white"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto gap-3 align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html#solucion">Solución</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#mapa">Estaciones</a></li>
+                    <li class="nav-item"><a class="nav-link" href="plan-de-negocio.html">Plan de Negocio</a></li>
+                    <li class="nav-item"><a class="nav-link text-white fw-bold active" href="plataforma-adso.html">Plataforma ADSO</a></li>
+                    <li class="nav-item">
+                        <a class="btn btn-silver px-4" href="index.html#contacto">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. Hero ADSO Software Platform -->
+    <section class="hero-section d-flex align-items-center justify-content-center text-center position-relative min-vh-100" id="inicio">
+        <div class="container z-2 pt-5">
+            <div class="badge-financial highlight mb-3" data-aos="fade-down">
+                <i class="fa-solid fa-code me-2"></i> Proyecto ADSO SENA • Análisis y Desarrollo de Software
+            </div>
+            <h1 class="display-2 fw-bold text-white mb-4 hero-title">
+                Plataforma Tecnológica<br>
+                <span class="silver-gradient">& Ecosistema Digital ADSO</span>
+            </h1>
+            <p class="lead text-aluminum mb-5 hero-subtitle max-w-md mx-auto">
+                Telemetría en tiempo real, monitoreo de sesiones de carga en Neiva, app móvil con suscripciones, sistema de fidelización y afiliados.
+            </p>
+
+            <div class="row g-4 justify-content-center" data-aos="fade-up" data-aos-delay="200">
+                <div class="col-6 col-md-3">
+                    <div class="glass-card p-4 text-center">
+                        <h3 class="display-6 fw-bold text-silver mb-1">OCPP 2.0.1</h3>
+                        <p class="text-aluminum small mb-0">Protocolo de Carga Vivo</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="glass-card p-4 text-center">
+                        <h3 class="display-6 fw-bold text-silver mb-1">100% Live</h3>
+                        <p class="text-aluminum small mb-0">Monitoreo Neiva</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="glass-card p-4 text-center">
+                        <h3 class="display-6 fw-bold text-silver mb-1">10 + 5</h3>
+                        <p class="text-aluminum small mb-0">Fidelización "Carga & Gana"</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="glass-card p-4 text-center">
+                        <h3 class="display-6 fw-bold text-white mb-1">App iOS/Android</h3>
+                        <p class="text-aluminum small mb-0">Red de Referidos</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-5">
+                <a href="#mapa-neiva" class="btn btn-silver btn-lg px-5 py-3 me-3 mb-3 mb-sm-0">Ver Mapa Neiva Tiempo Real</a>
+                <a href="#fidelizacion" class="btn btn-outline-silver btn-lg px-5 py-3">Ver Fidelización & Referidos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Mapa Interactivo de Neiva en Tiempo Real -->
+    <section class="section-padding dark-section" id="mapa-neiva">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h6 class="text-silver text-uppercase letter-spacing-2 mb-2">Telemetría de Software</h6>
+                <h2 class="display-4 fw-bold text-white mb-3">Estaciones en Neiva en Tiempo Real</h2>
+                <p class="text-aluminum lead max-w-md mx-auto">
+                    Visualiza la disponibilidad instantánea de cargadores en Neiva, el tipo de carga (Supercarga 30-40 min vs Convencional 2h) y el tiempo restante exacto de las sesiones activas.
+                </p>
+            </div>
+
+            <div class="row g-4 align-items-center">
+                <!-- Interactive Neiva Map Canvas Container -->
+                <div class="col-lg-7" data-aos="fade-right">
+                    <div class="neiva-map-container">
+                        <!-- City Grid Title Tag -->
+                        <div class="position-absolute top-0 start-0 p-3 z-3">
+                            <span class="badge-financial highlight">
+                                <i class="fa-solid fa-location-dot me-1 text-silver"></i> Neiva, Huila • Red Hyper Bold
+                            </span>
+                        </div>
+
+                        <!-- Pin 1: CC San Pedro Plaza -->
+                        <div class="map-pin" style="top: 25%; left: 65%;" data-station="station1">
+                            <div class="pin-badge busy">
+                                <span class="pulse-dot orange"></span>
+                                San Pedro Plaza (DC 150kW)
+                            </div>
+                        </div>
+
+                        <!-- Pin 2: Zona Centro -->
+                        <div class="map-pin" style="top: 48%; left: 45%;" data-station="station2">
+                            <div class="pin-badge available">
+                                <span class="pulse-dot green"></span>
+                                Zona Centro (DC 150kW)
+                            </div>
+                        </div>
+
+                        <!-- Pin 3: Calle 8 Sur -->
+                        <div class="map-pin" style="top: 72%; left: 35%;" data-station="station3">
+                            <div class="pin-badge busy">
+                                <span class="pulse-dot orange"></span>
+                                Zona Sur Calle 8 (AC 22kW)
+                            </div>
+                        </div>
+
+                        <!-- Pin 4: Av. 26 Norte -->
+                        <div class="map-pin" style="top: 32%; left: 25%;" data-station="station4">
+                            <div class="pin-badge available">
+                                <span class="pulse-dot green"></span>
+                                Av. 26 Norte (AC 22kW)
+                            </div>
+                        </div>
+
+                        <!-- Map Legend -->
+                        <div class="position-absolute bottom-0 start-0 p-3 z-3 w-100 d-flex gap-3 justify-content-center bg-dark bg-opacity-75">
+                            <span class="small text-aluminum"><span class="pulse-dot green me-1"></span> Disponible</span>
+                            <span class="small text-aluminum"><span class="pulse-dot orange me-1"></span> Ocupado (En Carga)</span>
+                            <span class="small text-silver fw-bold"><i class="fa-solid fa-hand-pointer me-1"></i> Haz clic en los pines</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Live Telemetry Card Panel -->
+                <div class="col-lg-5" data-aos="fade-left">
+                    <div class="glass-card p-4 p-md-5 border-silver-subtle position-relative overflow-hidden h-100">
+                        <div class="glow-effect"></div>
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <div>
+                                <span class="text-aluminum small text-uppercase d-block">Telemetría en Vivo</span>
+                                <h4 class="text-white fw-bold mb-0" id="telemetry-name">CC San Pedro Plaza</h4>
+                            </div>
+                            <span class="badge-financial" id="telemetry-status">🔴 En Carga Activa</span>
+                        </div>
+
+                        <p class="text-aluminum small mb-4" id="telemetry-type">Supercarga DC (150 kW) • Tiempo std: 30 - 40 min</p>
+
+                        <!-- Vehicle and Battery State -->
+                        <div class="p-3 bg-dark bg-opacity-50 rounded-3 mb-4 border border-secondary border-opacity-10">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="text-aluminum small"><i class="fa-solid fa-car-side me-2"></i> Vehículo Conectado:</span>
+                                <strong class="text-white small" id="telemetry-vehicle">BYD Yuan Plus EV</strong>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mb-1">
+                                <span class="text-aluminum small">Batería Actual:</span>
+                                <strong class="text-silver" id="telemetry-battery-percent">78%</strong>
+                            </div>
+                            <div class="charge-progress mb-2">
+                                <div class="charge-progress-bar" id="telemetry-progress-bar" style="width: 78%;"></div>
+                            </div>
+                        </div>
+
+                        <!-- Live Countdown Timer -->
+                        <div class="p-3 rounded-3 bg-secondary bg-opacity-10 border border-secondary border-opacity-25 mb-4 text-center">
+                            <span class="text-aluminum text-uppercase letter-spacing-1 small d-block mb-1">
+                                <i class="fa-solid fa-clock text-warning me-1"></i> Tiempo Restante para Finalizar Carga
+                            </span>
+                            <h3 class="display-6 fw-bold text-white silver-gradient mb-0 font-monospace" id="telemetry-timer">07m 14s</h3>
+                        </div>
+
+                        <div class="row g-2 text-center text-aluminum small">
+                            <div class="col-6">
+                                <div class="p-2 border border-secondary border-opacity-10 rounded">
+                                    <span class="d-block text-muted">Conectores</span>
+                                    <strong class="text-white" id="telemetry-connectors">CCS2 / CHAdeMO</strong>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="p-2 border border-secondary border-opacity-10 rounded">
+                                    <span class="d-block text-muted">Tarifa</span>
+                                    <strong class="text-white" id="telemetry-price">$2,500 / kWh</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Suscripciones Mensuales -->
+    <section class="section-padding deep-dark-section" id="suscripciones">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h6 class="text-silver text-uppercase letter-spacing-2 mb-2">Modelo de Negocio App</h6>
+                <h2 class="display-4 fw-bold text-white mb-3">Planes de Suscripción Mensual</h2>
+                <p class="text-aluminum lead max-w-md mx-auto">
+                    Accede a tarifas con descuento, reserva previa de cargadores y beneficios exclusivos a través de la App Móvil Hyper Bold.
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Starter Plan -->
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="plan-card">
+                        <div>
+                            <span class="badge-financial mb-3">Uso Ocasional</span>
+                            <h3 class="text-white fw-bold mb-2">Bold Explorer</h3>
+                            <p class="text-aluminum small mb-4">Ideal para conductores que cargan de manera eventual.</p>
+                            
+                            <h2 class="display-5 fw-bold text-white mb-4">$0 <span class="fs-6 text-aluminum">/mes</span></h2>
+                            
+                            <ul class="vstack gap-3 list-unstyled text-aluminum small mb-4">
+                                <li><i class="fa-solid fa-check text-silver me-2"></i> Pago por kWh consumido</li>
+                                <li><i class="fa-solid fa-check text-silver me-2"></i> Acceso a toda la red en Neiva</li>
+                                <li><i class="fa-solid fa-check text-silver me-2"></i> Monitoreo en tiempo real de carga</li>
+                                <li class="text-muted"><i class="fa-solid fa-xmark me-2"></i> Sin descuento en tarifa kWh</li>
+                            </ul>
+                        </div>
+                        <a href="index.html#contacto" class="btn btn-outline-silver w-100 py-3 fw-bold">Comenzar Gratis</a>
+                    </div>
+                </div>
+
+                <!-- Pro Plan (Featured) -->
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="plan-card featured position-relative overflow-hidden">
+                        <div class="glow-effect"></div>
+                        <div>
+                            <span class="badge-financial highlight mb-3"><i class="fa-solid fa-star me-1"></i> Más Popular</span>
+                            <h3 class="text-white fw-bold mb-2">Bold Pro</h3>
+                            <p class="text-aluminum small mb-4">Para conductores diarios de vehículos eléctricos.</p>
+                            
+                            <h2 class="display-5 fw-bold text-white mb-4">$49,000 <span class="fs-6 text-aluminum">/mes</span></h2>
+                            
+                            <ul class="vstack gap-3 list-unstyled text-aluminum small mb-4">
+                                <li><i class="fa-solid fa-check text-success me-2"></i> <strong>15% de descuento</strong> en tarifa por kWh</li>
+                                <li><i class="fa-solid fa-check text-success me-2"></i> Reserva prioritaria de conectores hasta 20 min antes</li>
+                                <li><i class="fa-solid fa-check text-success me-2"></i> Integración con programa <strong>Carga & Gana</strong></li>
+                                <li><i class="fa-solid fa-check text-success me-2"></i> Soporte VIP 24/7</li>
+                            </ul>
+                        </div>
+                        <a href="index.html#contacto" class="btn btn-silver w-100 py-3 fw-bold">Suscribirme a Bold Pro</a>
+                    </div>
+                </div>
+
+                <!-- Fleet Plan -->
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="plan-card">
+                        <div>
+                            <span class="badge-financial mb-3">Empresas & Taxis</span>
+                            <h3 class="text-white fw-bold mb-2">Bold Fleet</h3>
+                            <p class="text-aluminum small mb-4">Diseñado para flotas de domicilios, taxis o corporativas.</p>
+                            
+                            <h2 class="display-5 fw-bold text-white mb-4">$189,000 <span class="fs-6 text-aluminum">/mes</span></h2>
+                            
+                            <ul class="vstack gap-3 list-unstyled text-aluminum small mb-4">
+                                <li><i class="fa-solid fa-check text-silver me-2"></i> <strong>25% de descuento</strong> en tarifa por kWh</li>
+                                <li><i class="fa-solid fa-check text-silver me-2"></i> Hasta 5 vehículos por suscripción</li>
+                                <li><i class="fa-solid fa-check text-silver me-2"></i> Facturación corporativa centralizada</li>
+                                <li><i class="fa-solid fa-check text-silver me-2"></i> API de integración de telemetría de flota</li>
+                            </ul>
+                        </div>
+                        <a href="index.html#contacto" class="btn btn-outline-silver w-100 py-3 fw-bold">Plan Corporativo Flotas</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Programa de Fidelización "Carga & Gana" -->
+    <section class="section-padding dark-section" id="fidelizacion">
+        <div class="container">
+            <div class="glass-card p-4 p-md-5" data-aos="zoom-in">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 mb-4 mb-lg-0">
+                        <div class="badge-financial positive mb-3">
+                            <i class="fa-solid fa-gift me-1"></i> Estrategia de Fidelización ADSO
+                        </div>
+                        <h2 class="display-5 fw-bold text-white mb-3">Programa "Carga & Gana"</h2>
+                        <h4 class="text-silver fw-bold mb-3">Realiza 10 Cargas ➔ ¡Te regalamos 5 Cargas Más!</h4>
+                        <p class="text-aluminum lead mb-4">
+                            Premiamos tu recurrencia en la red Hyper Bold. Cada vez que recargas tu vehículo eléctrico y registras la sesión en la App, acumulas puntos de carga. Al llegar a 10 cargas registradas, el sistema te otorga automáticamente <strong>5 sesiones de Supercarga Ultrarrápida completamente gratis</strong>.
+                        </p>
+                        <button class="btn btn-silver btn-lg px-4 py-3 fw-bold" id="btn-simulate-charge">
+                            <i class="fa-solid fa-bolt me-2"></i> Simular Carga Realizada en la App
+                        </button>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="loyalty-progress-container">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="text-white fw-bold">Progreso de tu Tarjeta Digital</span>
+                                <span class="badge-financial highlight" id="loyalty-counter-val">0 / 10</span>
+                            </div>
+
+                            <!-- 10 Step Dots Grid -->
+                            <div class="d-flex flex-wrap gap-2 justify-content-center mb-4">
+                                <div class="charge-step-dot">1</div>
+                                <div class="charge-step-dot">2</div>
+                                <div class="charge-step-dot">3</div>
+                                <div class="charge-step-dot">4</div>
+                                <div class="charge-step-dot">5</div>
+                                <div class="charge-step-dot">6</div>
+                                <div class="charge-step-dot">7</div>
+                                <div class="charge-step-dot">8</div>
+                                <div class="charge-step-dot">9</div>
+                                <div class="charge-step-dot">10</div>
+                            </div>
+
+                            <!-- Reward Alert Message -->
+                            <div class="p-3 bg-success bg-opacity-20 border border-success border-opacity-40 rounded-3 text-center d-none" id="loyalty-reward-msg">
+                                <h5 class="text-success fw-bold mb-1">🎉 ¡FELICIDADES!</h5>
+                                <p class="text-white small mb-0">Has completado 10 cargas. Se han acreditado <strong>5 Cargas Ultrarrápidas de Obsequio</strong> a tu cuenta.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Sistema de Afiliados y Referidos ("Hyper Referidos") -->
+    <section class="section-padding deep-dark-section" id="referidos">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right">
+                    <h6 class="text-silver text-uppercase letter-spacing-2 mb-2">Crecimiento Orgánico</h6>
+                    <h2 class="display-4 fw-bold text-white mb-3">Sistema de Afiliados & Referidos</h2>
+                    <p class="text-aluminum lead mb-4">
+                        Invita a otros conductores de vehículos eléctricos en Neiva utilizando tu código único de referido. Por cada amigo que se registre y complete su primera carga:
+                    </p>
+
+                    <div class="vstack gap-3 mb-4">
+                        <div class="d-flex align-items-center gap-3">
+                            <div class="stat-box success p-2">
+                                <i class="fa-solid fa-battery-charging text-success fs-4"></i>
+                            </div>
+                            <div>
+                                <strong class="text-white d-block">Tu Amigo Recibe:</strong>
+                                <span class="text-aluminum small">25 kWh de Carga Gratis en su primer recarga.</span>
+                            </div>
+                        </div>
+
+                        <div class="d-flex align-items-center gap-3">
+                            <div class="stat-box p-2">
+                                <i class="fa-solid fa-wallet text-silver fs-4"></i>
+                            </div>
+                            <div>
+                                <strong class="text-white d-block">Tú Recibes:</strong>
+                                <span class="text-aluminum small">$15,000 COP de saldo abonado directamente a tu mensualidad o cargas futuras.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="glass-card p-4 p-md-5 border-silver-subtle">
+                        <h4 class="text-white fw-bold mb-4"><i class="fa-solid fa-calculator me-2 text-silver"></i> Simulador de Ganancias por Referidos</h4>
+
+                        <div class="mb-4">
+                            <div class="d-flex justify-content-between mb-2">
+                                <label class="text-aluminum font-monospace small mb-0">Amigos referidos este mes:</label>
+                                <span class="text-white fw-bold" id="ref-friends-val">5 amigos</span>
+                            </div>
+                            <input type="range" class="hyper-range" id="ref-friends-slider" min="1" max="25" value="5">
+                        </div>
+
+                        <div class="p-3 bg-dark bg-opacity-50 rounded-3 mb-4 border border-secondary border-opacity-10">
+                            <div class="row text-center g-3">
+                                <div class="col-6 border-end border-secondary border-opacity-25">
+                                    <span class="text-aluminum small d-block">kWh Acumulados Gratis</span>
+                                    <h4 class="fw-bold text-white mb-0" id="ref-out-kwh">125 kWh Gratis</h4>
+                                </div>
+                                <div class="col-6">
+                                    <div class="text-aluminum small d-block">Cashback Acumulado</div>
+                                    <h4 class="fw-bold text-silver mb-0" id="ref-out-cash">$75,000 COP</h4>
+                                </div>
+                            </div>
+                        </div>
+
+                        <a href="index.html#contacto" class="btn btn-silver w-100 py-3 fw-bold">Obtener Mi Código de Referido</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Arquitectura del Software (ADSO SENA) -->
+    <section class="section-padding dark-section" id="arquitectura">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h6 class="text-silver text-uppercase letter-spacing-2 mb-2">Especificaciones Técnicas</h6>
+                <h2 class="display-4 fw-bold text-white mb-3">Arquitectura de Software ADSO</h2>
+                <p class="text-aluminum lead max-w-md mx-auto">
+                    El sistema está estructurado bajo patrones de diseño modernos y desacoplados para garantizar alta disponibilidad y baja latencia.
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="glass-card p-4 text-center h-100">
+                        <i class="fa-solid fa-network-wired fs-1 text-silver mb-3"></i>
+                        <h5 class="text-white fw-bold mb-2">Protocolo OCPP 2.0.1</h5>
+                        <p class="text-aluminum small mb-0">Comunicación WebSocket segura bidireccional entre hardware de carga y el servidor Cloud.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="glass-card p-4 text-center h-100">
+                        <i class="fa-solid fa-server fs-1 text-silver mb-3"></i>
+                        <h5 class="text-white fw-bold mb-2">Backend Microservicios</h5>
+                        <p class="text-aluminum small mb-0">API REST & GraphQL para gestión de sesiones, cobranzas y estado en tiempo real.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="glass-card p-4 text-center h-100">
+                        <i class="fa-solid fa-mobile-screen-button fs-1 text-silver mb-3"></i>
+                        <h5 class="text-white fw-bold mb-2">App Móvil Multiplataforma</h5>
+                        <p class="text-aluminum small mb-0">Experiencia nativa en iOS y Android para mapas, pagos integrados (Nequi, PSE) y fidelización.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+                    <div class="glass-card p-4 text-center h-100">
+                        <i class="fa-solid fa-chart-pie fs-1 text-silver mb-3"></i>
+                        <h5 class="text-white fw-bold mb-2">Dashboard CPMS</h5>
+                        <p class="text-aluminum small mb-0">Panel de control administrativo web para supervisar consumo, tarifas y estado operativo de la red.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer & Contact CTA -->
+    <footer class="deep-dark-section py-5 border-top border-secondary border-opacity-10" id="contacto">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0 text-center text-lg-start">
+                    <h3 class="fw-bold text-white mb-2"><span class="silver-text">HYPER</span> BOLD</h3>
+                    <p class="text-aluminum mb-0">Ecosistema de Software & Carga Rápida de Vehículos Eléctricos en Neiva.</p>
+                </div>
+                <div class="col-lg-6 text-center text-lg-end">
+                    <a href="index.html#contacto" class="btn btn-silver btn-lg px-5 py-3 me-2 mb-2 mb-sm-0">Agendar Demostración de Software</a>
+                    <a href="index.html" class="btn btn-outline-silver btn-lg px-4 py-3">Volver al Inicio</a>
+                </div>
+            </div>
+            <div class="mt-5 pt-4 border-top border-secondary border-opacity-10 text-center text-aluminum small">
+                &copy; 2026 Hyper Bold. Proyecto ADSO SENA. Todos los derechos reservados. Neiva, Huila.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.29/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- App Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/adso-platform.js"></script>
+</body>
+</html>
