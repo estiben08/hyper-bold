@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hyper Bold | La energía que moverá el futuro del Huila</title>
+    <meta name="description" content="Primera red privada de estaciones de carga para vehículos eléctricos en Neiva, Huila.">
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- FontAwesome (Icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Canvas for subtle background particles (GSAP) -->
+    <canvas id="hero-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top hyper-nav">
+        <div class="container">
+            <a class="navbar-brand text-white fw-bold fs-4" href="#">
+                <span class="silver-text">HYPER</span> BOLD
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars text-white"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto gap-3">
+                    <li class="nav-item"><a class="nav-link" href="#solucion">Solución</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#mapa">Estaciones</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#roadmap">Roadmap</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#equipo">Equipo</a></li>
+                    <li class="nav-item">
+                        <a class="btn btn-silver px-4" href="#contacto">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. Hero -->
+    <section class="hero-section d-flex align-items-center justify-content-center text-center position-relative min-vh-100" id="inicio">
+        <div class="container z-2">
+            <h1 class="display-1 fw-bold text-white mb-4 hero-title">
+                La energía que moverá<br>
+                <span class="silver-gradient">el futuro del Huila.</span>
+            </h1>
+            <p class="lead text-aluminum mb-5 hero-subtitle">
+                Primera red privada de estaciones de carga rápida para vehículos eléctricos en Neiva.
+            </p>
+            <div class="hero-cta d-flex gap-4 justify-content-center">
+                <a href="#mapa" class="btn btn-silver btn-lg px-5 py-3">Descubrir Red</a>
+                <a href="#contacto" class="btn btn-outline-silver btn-lg px-5 py-3">Invertir</a>
+            </div>
+        </div>
+        <!-- Scroll indicator -->
+        <div class="scroll-indicator position-absolute bottom-0 mb-5 text-center w-100">
+            <span class="text-aluminum text-uppercase small letter-spacing-2 d-block mb-2">Scroll</span>
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. El Problema -->
+    <section class="section-padding dark-section" id="problema">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5 mb-lg-0" data-aos="fade-right">
+                    <h6 class="text-silver text-uppercase letter-spacing-2 mb-3">El Problema</h6>
+                    <h2 class="display-4 fw-bold text-white mb-4">La adopción EV frenada por la infraestructura.</h2>
+                    <p class="text-aluminum lead">Neiva se enfrenta a una transición inminente hacia la movilidad sostenible, pero la falta de puntos de carga rápida genera "ansiedad de rango" en los conductores, limitando la adopción masiva de vehículos eléctricos.</p>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="glass-card p-5 border-silver-subtle position-relative overflow-hidden">
+                        <div class="glow-effect"></div>
+                        <div class="row text-center g-4">
+                            <div class="col-6">
+                                <h3 class="display-3 fw-bold text-silver counter" data-target="0">0</h3>
+                                <p class="text-aluminum mb-0">Estaciones rápidas en Neiva</p>
+                            </div>
+                            <div class="col-6">
+                                <h3 class="display-3 fw-bold text-silver counter" data-target="85">85</h3><span class="fs-3 text-silver">%</span>
+                                <p class="text-aluminum mb-0">Demanda insatisfecha</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Nuestra Solución -->
+    <section class="section-padding deep-dark-section" id="solucion">
+        <div class="container text-center">
+            <h6 class="text-silver text-uppercase letter-spacing-2 mb-3" data-aos="fade-up">Nuestra Solución</h6>
+            <h2 class="display-4 fw-bold text-white mb-5 pb-4" data-aos="fade-up" data-aos-delay="100">La primera red interconectada.</h2>
+            
+            <div class="row g-5">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-card glass-card p-5 h-100">
+                        <div class="icon-wrapper mb-4">
+                            <i class="fa-solid fa-bolt text-silver fs-1"></i>
+                        </div>
+                        <h4 class="text-white mb-3">Carga Ultra Rápida</h4>
+                        <p class="text-aluminum">Tecnología de vanguardia que carga tu vehículo al 80% en menos de 30 minutos.</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-card glass-card p-5 h-100">
+                        <div class="icon-wrapper mb-4">
+                            <i class="fa-solid fa-leaf text-silver fs-1"></i>
+                        </div>
+                        <h4 class="text-white mb-3">Energía 100% Limpia</h4>
+                        <p class="text-aluminum">Abastecimiento respaldado por fuentes renovables para cero emisiones reales.</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-card glass-card p-5 h-100">
+                        <div class="icon-wrapper mb-4">
+                            <i class="fa-solid fa-mobile-screen-button text-silver fs-1"></i>
+                        </div>
+                        <h4 class="text-white mb-3">Experiencia Digital</h4>
+                        <p class="text-aluminum">Reserva, monitorea y paga desde una aplicación minimalista e intuitiva.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Las 3 estaciones (Mapa) -->
+    <section class="section-padding map-section position-relative overflow-hidden" id="mapa">
+        <div class="container z-2 position-relative">
+            <div class="text-center mb-5 pb-3">
+                <h6 class="text-silver text-uppercase letter-spacing-2 mb-3" data-aos="fade-up">Ubicaciones Estratégicas</h6>
+                <h2 class="display-4 fw-bold text-white" data-aos="fade-up" data-aos-delay="100">Cobertura total en Neiva.</h2>
+            </div>
+            
+            <div class="row g-4 justify-content-center">
+                <!-- Estación 1 -->
+                <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="station-card glass-card p-4">
+                        <div class="station-status active mb-3"><span class="pulse"></span> Operativa</div>
+                        <h4 class="text-white">Estación Norte</h4>
+                        <p class="text-aluminum small mb-4">Ubicada en el corredor comercial, ideal para recargas durante compras.</p>
+                        <div class="d-flex justify-content-between text-silver border-top border-secondary pt-3">
+                            <span><i class="fa-solid fa-plug"></i> 4 Puertos</span>
+                            <span>150 kW</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Estación 2 -->
+                <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="station-card glass-card p-4">
+                        <div class="station-status planning mb-3"><span class="pulse"></span> En Construcción</div>
+                        <h4 class="text-white">Estación Centro</h4>
+                        <p class="text-aluminum small mb-4">Estratégicamente posicionada en el corazón corporativo y gubernamental.</p>
+                        <div class="d-flex justify-content-between text-silver border-top border-secondary pt-3">
+                            <span><i class="fa-solid fa-plug"></i> 6 Puertos</span>
+                            <span>150 kW</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Estación 3 -->
+                <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="station-card glass-card p-4">
+                        <div class="station-status planning mb-3"><span class="pulse"></span> Fase 2</div>
+                        <h4 class="text-white">Estación Sur</h4>
+                        <p class="text-aluminum small mb-4">Conectando la salida hacia Pitalito, vital para viajeros frecuentes.</p>
+                        <div class="d-flex justify-content-between text-silver border-top border-secondary pt-3">
+                            <span><i class="fa-solid fa-plug"></i> 4 Puertos</span>
+                            <span>100 kW</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Fondo estilo mapa minimalista con glow -->
+        <div class="map-bg"></div>
+    </section>
+
+    <!-- 5. Cómo funciona & 6. Beneficios -->
+    <section class="section-padding dark-section" id="como-funciona">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5 order-lg-2 mb-5 mb-lg-0" data-aos="fade-left">
+                    <h6 class="text-silver text-uppercase letter-spacing-2 mb-3">Simplicidad</h6>
+                    <h2 class="display-4 fw-bold text-white mb-4">Conecta. Carga. Continúa.</h2>
+                    <p class="text-aluminum lead mb-5">Un proceso diseñado sin fricciones, inspirado en las mejores interfaces del mundo.</p>
+                    
+                    <div class="step-list">
+                        <div class="step-item d-flex gap-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+                            <div class="step-number text-silver fs-4 fw-bold">01</div>
+                            <div>
+                                <h5 class="text-white">Ubica tu estación</h5>
+                                <p class="text-aluminum small">Usa la app de Hyper Bold para encontrar la estación disponible más cercana.</p>
+                            </div>
+                        </div>
+                        <div class="step-item d-flex gap-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                            <div class="step-number text-silver fs-4 fw-bold">02</div>
+                            <div>
+                                <h5 class="text-white">Conecta tu vehículo</h5>
+                                <p class="text-aluminum small">Nuestros cables de aleación ligera se conectan en un solo movimiento fluido.</p>
+                            </div>
+                        </div>
+                        <div class="step-item d-flex gap-4" data-aos="fade-up" data-aos-delay="300">
+                            <div class="step-number text-silver fs-4 fw-bold">03</div>
+                            <div>
+                                <h5 class="text-white">Carga inteligente</h5>
+                                <p class="text-aluminum small">El pago se procesa automáticamente al desconectar. Sin tarjetas ni esperas.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7 order-lg-1" data-aos="fade-right">
+                    <!-- Representación visual premium de la app/estación -->
+                    <div class="premium-mockup glass-card d-flex align-items-center justify-content-center position-relative">
+                        <div class="glow-effect large"></div>
+                        <div class="app-ui position-relative z-2 p-4 text-center">
+                            <i class="fa-solid fa-battery-full text-silver" style="font-size: 5rem;"></i>
+                            <h3 class="text-white mt-4 fw-bold">Cargando</h3>
+                            <p class="text-silver mb-0 fs-5">85% • 12 min restantes</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Modelo de negocio & 8. Proyección financiera -->
+    <section class="section-padding deep-dark-section border-top border-secondary" id="negocio">
+        <div class="container">
+            <div class="text-center mb-5 pb-4">
+                <h6 class="text-silver text-uppercase letter-spacing-2 mb-3" data-aos="fade-up">Visión Comercial</h6>
+                <h2 class="display-4 fw-bold text-white" data-aos="fade-up" data-aos-delay="100">Escalabilidad probada.</h2>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="glass-card p-5 h-100">
+                        <h4 class="text-white mb-4">Modelo de Negocio</h4>
+                        <ul class="list-unstyled text-aluminum line-height-lg">
+                            <li class="mb-3"><i class="fa-solid fa-check text-silver me-3"></i> <strong>Pago por uso (Pay-as-you-go):</strong> Facturación por kWh consumido.</li>
+                            <li class="mb-3"><i class="fa-solid fa-check text-silver me-3"></i> <strong>Membresías Premium:</strong> Tarifas preferenciales para usuarios frecuentes.</li>
+                            <li class="mb-3"><i class="fa-solid fa-check text-silver me-3"></i> <strong>B2B Flotas:</strong> Convenios con empresas de transporte y logística local.</li>
+                            <li><i class="fa-solid fa-check text-silver me-3"></i> <strong>Retail Partnerships:</strong> Ingresos por publicidad y convenios con los comercios aledaños.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="glass-card p-5 h-100 d-flex flex-column justify-content-center">
+                        <h4 class="text-white mb-4">Crecimiento Proyectado (Usuarios)</h4>
+                        <!-- Gráfico simplificado creado con CSS/HTML para diseño elegante -->
+                        <div class="chart-container w-100 mt-4">
+                            <div class="chart-bar-group d-flex align-items-end h-100 gap-3">
+                                <div class="chart-bar" style="height: 20%;"><span class="chart-label">Q1</span></div>
+                                <div class="chart-bar" style="height: 45%;"><span class="chart-label">Q2</span></div>
+                                <div class="chart-bar" style="height: 70%;"><span class="chart-label">Q3</span></div>
+                                <div class="chart-bar" style="height: 95%;"><span class="chart-label">Q4</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Roadmap -->
+    <section class="section-padding dark-section" id="roadmap">
+        <div class="container">
+            <div class="text-center mb-5 pb-4">
+                <h6 class="text-silver text-uppercase letter-spacing-2 mb-3" data-aos="fade-up">El Futuro</h6>
+                <h2 class="display-4 fw-bold text-white" data-aos="fade-up" data-aos-delay="100">Roadmap.</h2>
+            </div>
+            
+            <div class="timeline position-relative">
+                <div class="timeline-line"></div>
+                
+                <div class="timeline-item row g-0" data-aos="fade-up">
+                    <div class="col-md-6 text-md-end pe-md-5 mb-4 mb-md-0 timeline-content left">
+                        <h4 class="text-white">Fase 1: Fundación</h4>
+                        <p class="text-aluminum">Apertura de la Estación Norte y lanzamiento de la App Beta. Primeros 100 usuarios fundadores.</p>
+                    </div>
+                    <div class="col-md-6 ps-md-5 timeline-content right position-relative">
+                        <div class="timeline-dot"></div>
+                        <h5 class="text-silver mt-1">Q3 2026</h5>
+                    </div>
+                </div>
+                
+                <div class="timeline-item row g-0 mt-5" data-aos="fade-up">
+                    <div class="col-md-6 text-md-end pe-md-5 mb-4 mb-md-0 timeline-content left order-md-2 text-start ps-md-5 position-relative">
+                        <div class="timeline-dot"></div>
+                        <h5 class="text-silver mt-1">Q1 2027</h5>
+                    </div>
+                    <div class="col-md-6 ps-md-5 timeline-content right order-md-1 text-md-end pe-md-5">
+                        <h4 class="text-white">Fase 2: Expansión Centro</h4>
+                        <p class="text-aluminum">Inauguración del Hub Centro. Alianzas corporativas B2B para flotas de empresas locales.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item row g-0 mt-5" data-aos="fade-up">
+                    <div class="col-md-6 text-md-end pe-md-5 mb-4 mb-md-0 timeline-content left">
+                        <h4 class="text-white">Fase 3: Cobertura Total</h4>
+                        <p class="text-aluminum">Apertura de la Estación Sur. Reducción de costos por economía de escala e integración de energía solar in-situ.</p>
+                    </div>
+                    <div class="col-md-6 ps-md-5 timeline-content right position-relative">
+                        <div class="timeline-dot"></div>
+                        <h5 class="text-silver mt-1">Q3 2027</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. Equipo Hyper Bold -->
+    <section class="section-padding deep-dark-section" id="equipo">
+        <div class="container text-center">
+            <h6 class="text-silver text-uppercase letter-spacing-2 mb-3" data-aos="fade-up">El Motor</h6>
+            <h2 class="display-4 fw-bold text-white mb-5 pb-4" data-aos="fade-up" data-aos-delay="100">Equipo Hyper Bold.</h2>
+            
+            <div class="row g-4 justify-content-center">
+                <!-- Integrante 1 -->
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="team-card glass-card p-4">
+                        <div class="team-img-wrapper mb-4">
+                            <!-- Placeholder premium image -->
+                            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=400&h=400" alt="CEO" class="img-fluid rounded-circle grayscale-hover">
+                        </div>
+                        <h5 class="text-white mb-1">Nombre Apellido</h5>
+                        <p class="text-silver small mb-3">CEO & Fundador</p>
+                        <p class="text-aluminum small mb-4">Visión estratégica y desarrollo de negocios en el sector energético.</p>
+                        <div class="team-social">
+                            <a href="#" class="text-aluminum hover-silver"><i class="fa-brands fa-linkedin fs-5"></i></a>
+                            <a href="#" class="text-aluminum hover-silver ms-3"><i class="fa-regular fa-envelope fs-5"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Integrante 2 -->
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="team-card glass-card p-4">
+                        <div class="team-img-wrapper mb-4">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=400&h=400" alt="CTO" class="img-fluid rounded-circle grayscale-hover">
+                        </div>
+                        <h5 class="text-white mb-1">Nombre Apellido</h5>
+                        <p class="text-silver small mb-3">CTO</p>
+                        <p class="text-aluminum small mb-4">Experto en infraestructura eléctrica y desarrollo de hardware.</p>
+                        <div class="team-social">
+                            <a href="#" class="text-aluminum hover-silver"><i class="fa-brands fa-linkedin fs-5"></i></a>
+                            <a href="#" class="text-aluminum hover-silver ms-3"><i class="fa-regular fa-envelope fs-5"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Integrante 3 -->
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="team-card glass-card p-4">
+                        <div class="team-img-wrapper mb-4">
+                            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&q=80&w=400&h=400" alt="COO" class="img-fluid rounded-circle grayscale-hover">
+                        </div>
+                        <h5 class="text-white mb-1">Nombre Apellido</h5>
+                        <p class="text-silver small mb-3">COO</p>
+                        <p class="text-aluminum small mb-4">Operaciones logísticas y despliegue de estaciones de carga.</p>
+                        <div class="team-social">
+                            <a href="#" class="text-aluminum hover-silver"><i class="fa-brands fa-linkedin fs-5"></i></a>
+                            <a href="#" class="text-aluminum hover-silver ms-3"><i class="fa-regular fa-envelope fs-5"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. Contacto -->
+    <section class="section-padding dark-section" id="contacto">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center" data-aos="zoom-in">
+                    <h2 class="display-4 fw-bold text-white mb-4">Únete a la revolución.</h2>
+                    <p class="text-aluminum lead mb-5">Ya sea como usuario, inversor o partner comercial, el futuro del Huila te espera.</p>
+                    
+                    <form class="glass-card p-5 text-start max-w-md mx-auto">
+                        <div class="mb-4">
+                            <label class="form-label text-silver small text-uppercase letter-spacing-1">Nombre Completo</label>
+                            <input type="text" class="form-control hyper-input" placeholder="Elon Musk">
+                        </div>
+                        <div class="mb-4">
+                            <label class="form-label text-silver small text-uppercase letter-spacing-1">Correo Electrónico</label>
+                            <input type="email" class="form-control hyper-input" placeholder="elon@example.com">
+                        </div>
+                        <div class="mb-5">
+                            <label class="form-label text-silver small text-uppercase letter-spacing-1">Mensaje</label>
+                            <textarea class="form-control hyper-input" rows="3" placeholder="Estoy interesado en..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-silver btn-lg w-100">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-4 border-top border-secondary text-center">
+        <div class="container">
+            <p class="text-aluminum small mb-0">&copy; 2026 Hyper Bold. Todos los derechos reservados. Neiva, Huila.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/lenis@1.1.9/dist/lenis.min.js"></script>
+    <!-- GSAP Core & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    
+    <!-- Custom Script -->
+    <script src="js/main.js"></script>
+</body>
+</html>
